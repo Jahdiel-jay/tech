@@ -1,0 +1,7 @@
+{
+    "recommendations": [
+        "sonarsource.sonarlint-vscode",
+        "github.vscode-pull-request-github",
+        "formulahendry.auto-rename-tag"
+    ]
+}
